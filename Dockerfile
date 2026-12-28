@@ -1,4 +1,4 @@
-FROM python:3.15.0-alpine3.24@sha256:2699b90f4d562a22e2dd076c82f964032f64814204bff36d271a54ba4cc2c7e2
+FROM python:3.15.3-alpine3.24@sha256:8dd93c7c85ffa0a934cdbc771f47a0ed90866abb0a0a06ecc3a158764db1d9f1
 
 LABEL org.opencontainers.image.title="PSB grounded legal RAG batch runner" \
       org.opencontainers.image.source="https://github.com/Moonwuk/grounded-legal-rag"
